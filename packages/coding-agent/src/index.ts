@@ -73,6 +73,7 @@ export type {
 	ExtensionContext,
 	ExtensionContextActions,
 	ExtensionError,
+	ExtensionErrorEvent,
 	ExtensionEvent,
 	ExtensionFactory,
 	ExtensionFlag,

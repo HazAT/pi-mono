@@ -1027,6 +1027,7 @@ export interface ExtensionAPI {
 	on(event: "tool_result", handler: ExtensionHandler<ToolResultEvent, ToolResultEventResult>): void;
 	on(event: "user_bash", handler: ExtensionHandler<UserBashEvent, UserBashEventResult>): void;
 	on(event: "input", handler: ExtensionHandler<InputEvent, InputEventResult>): void;
+	on(event: "extension_error", handler: ExtensionHandler<ExtensionErrorEvent>): void;
 
 	// =========================================================================
 	// Tool Registration
@@ -1446,6 +1447,14 @@ export interface LoadExtensionsResult {
 // ============================================================================
 
 export interface ExtensionError {
+	extensionPath: string;
+	event: string;
+	error: string;
+	stack?: string;
+}
+
+export interface ExtensionErrorEvent {
+	type: "extension_error";
 	extensionPath: string;
 	event: string;
 	error: string;

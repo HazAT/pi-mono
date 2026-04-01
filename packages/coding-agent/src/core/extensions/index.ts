@@ -58,6 +58,7 @@ export type {
 	ExtensionContextActions,
 	// Errors
 	ExtensionError,
+	ExtensionErrorEvent,
 	ExtensionEvent,
 	ExtensionFactory,
 	ExtensionFlag,
